@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Películas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d253f; 
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<body class="text-white pt-10">
+
+    <div class="container mx-auto p-4 max-w-3xl">
+        <h1 class="text-4xl font-extrabold text-center mb-10 text-cyan-400">
+            🎬 Buscador de Películas
+        </h1>
+
+        <div class="flex space-x-3 mb-10 justify-center">
+            <input 
+                type="text" 
+                id="movieInput" 
+                placeholder="Escribe el título (ej: Interstellar)" 
+                class="w-full max-w-lg p-3 rounded-lg border-2 border-cyan-700 bg-gray-800 text-white placeholder-gray-400 focus:outline-none focus:ring-4 focus:ring-cyan-500 transition duration-300"
+            />
+            <button 
+                id="searchBtn" 
+                class="px-6 py-3 bg-cyan-500 text-gray-900 font-bold rounded-lg hover:bg-cyan-400 transform hover:scale-105 transition duration-200"
+            >
+                Buscar
+            </button>
+        </div>
+
+        <div id="resultArea" class="p-6 text-center text-gray-400">
+            <p>Ingresa un título y presiona Buscar para ver la información.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script> 
+</body>
+</html>
